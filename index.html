@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-v="2026-12-24.5"><head><meta charset="utf-8">
+<html lang="vi" data-v="2026-12-24.6"><head><meta charset="utf-8">
 <title>Quản lý nhắc việc</title>
 <script>try{document.documentElement.dataset.c=localStorage.getItem("mau")||""}catch{}</script>
 <meta name="robots" content="noindex"><meta name="theme-color" content="#0b4d35">
@@ -117,7 +117,8 @@ header button{min-height:38px;padding:5px 14px;font-size:15px}#me{padding:3px 14
 @media(max-width:480px){.hb img{display:none}header p{font-size:10.5px}h1{font-size:16px}#ubar{gap:4px}}
 @media(max-height:430px){#hd{position:static}#bar{top:0}}
 .ic{display:block;width:20px;height:20px;margin:auto;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}.eye{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E")}.pen{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-5L16 4l4 4L9 19zM13.5 6.5l4 4'/%3E%3C/svg%3E")}.bin{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6'/%3E%3C/svg%3E")}button:has(>.ic){min-width:44px;padding-inline:10px}
-#rm:empty,#gm:empty{display:none}.ql #pf,.ql #tf,.ql #mkA,.ql #top .demo,.ql [data-del],.ql #pl [data-e],.ql [data-r],.ql [data-x],.ql label:has(#bN){display:none!important}.st0{display:inline-block;border:1px solid var(--line);font-weight:600;font-size:13px;border-radius:4px;padding:2px 8px}button.tile{cursor:pointer;outline-offset:2px}button.tile::after{content:"Xem danh sách";font-size:13px;font-weight:600;text-decoration:underline;margin-top:2px}button.tile[aria-expanded=true]::after{content:"Thu gọn"}
+#rm:empty,#gm:empty{display:none}.ql #pf,.ql #tf,.ql #mkA,.ql #top .demo,.ql [data-del],.ql #pl [data-e],.ql [data-r],.ql [data-x],.ql label:has(#bN){display:none!important}.act button.g{background:var(--g);color:#fff;border-color:var(--g);flex:1 1 auto;padding-inline:8px}.act button.ed:not([title]){flex:1 1 auto;padding-inline:8px}.act button[data-id]{background:var(--k);color:#fff;border-color:var(--k)}#att button,#ml .tk{grid-template-columns:minmax(0,1fr) fit-content(50%)}#att span{white-space:normal}#dlg .ck{margin-top:-8px}
+.st0{display:inline-block;border:1px solid var(--line);font-weight:600;font-size:13px;border-radius:4px;padding:2px 8px}button.tile{cursor:pointer;outline-offset:2px}button.tile::after{content:"Xem danh sách";font-size:13px;font-weight:600;text-decoration:underline;margin-top:2px}button.tile[aria-expanded=true]::after{content:"Thu gọn"}
 .lg{border-bottom:1px solid var(--line);padding:8px 0;font-size:15px;overflow-wrap:anywhere}#lgl{max-height:55dvh;overflow:auto;margin-bottom:10px}#onb{max-height:70dvh;overflow:auto}#onb .pr:first-child{border-top-width:1px}
 @media(max-width:640px){#sum{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}}
 #dash.one{grid-template-columns:minmax(0,1fr)}#dash.one #sumc,#dash.one #attc{display:none}#dash:not(.one) #sumc{display:block}
@@ -153,7 +154,7 @@ header button{min-height:38px;padding:5px 14px;font-size:15px}#me{padding:3px 14
 <dialog id="dlg" aria-labelledby="dt"><form id="f"><h2 id="dt" style="margin-bottom:16px"></h2>
 <div id="mgr"><label>Nội dung báo cáo (loại văn bản)<input id="title" maxlength="300"></label>
 <div class="two"><label>Đơn vị nhận báo cáo<input id="unit" maxlength="120" list="units"><datalist id="units"></datalist></label><label>Thuộc chuyên đề<select id="tp"></select></label>
-<label>Thời hạn hoàn thành<input id="due" type="date"></label><label>Báo sắp đến hạn trước (số ngày)<input id="remind" type="number" min="0" max="60"></label></div>
+<div><label>Thời hạn hoàn thành<input id="due" type="date"></label><label class="ck"><input type="checkbox" id="dY"> Nhắc việc hàng ngày</label></div><label>Báo sắp đến hạn trước (số ngày)<input id="remind" type="number" min="0" max="60"></label></div>
 <div class="row" id="hq" style="margin-bottom:14px"><button type="button" data-n="1">Thêm 1 ngày</button><button type="button" data-n="3">Thêm 3 ngày</button><button type="button" data-n="7">Thêm 7 ngày</button><span id="hp"></span></div>
 <label>Phụ trách chung<select id="lead"></select></label>
 <fieldset><legend>Cán bộ cùng thực hiện: <span id="pn">0</span></legend><input id="pq" type="search" placeholder="Tìm tên cán bộ" aria-label="Tìm tên cán bộ" style="width:100%"><div id="pick"></div></fieldset></div>
@@ -174,14 +175,15 @@ header button{min-height:38px;padding:5px 14px;font-size:15px}#me{padding:3px 14
 <dialog id="md" aria-labelledby="mt"><h2 id="mt" style="margin-bottom:14px"></h2><div id="ml"></div><button id="mc" class="main">Đóng</button></dialog>
 <dialog id="sd" aria-labelledby="st"><form id="sf"><h2 id="st"></h2><p class="demo">Chỉ những ô bạn điền mới được đổi. Ô để trống thì từng việc giữ nguyên như cũ.</p>
 <div class="two"><label>Phụ trách chung<select id="sL"></select></label><label>Thêm cán bộ cùng thực hiện<select id="sT"></select></label><label>Đơn vị nhận báo cáo<input id="sU" maxlength="120" list="units" placeholder="Giữ nguyên"></label><label>Thuộc chuyên đề<select id="sP"></select></label>
-<label>Thời hạn mới<input id="sD" type="date"></label><label>Hoặc dời hạn thêm (số ngày)<input id="sN" type="number" min="-365" max="365" placeholder="Giữ nguyên"></label><label>Báo sắp đến hạn trước (số ngày)<input id="sR" type="number" min="0" max="60" placeholder="Giữ nguyên"></label><label>Tiến độ<select id="sC"><option value="">Giữ nguyên</option></select></label></div>
+<label>Thời hạn mới<input id="sD" type="date"></label><label>Hoặc dời hạn thêm (số ngày)<input id="sN" type="number" min="-365" max="365" placeholder="Giữ nguyên"></label><label>Báo sắp đến hạn trước (số ngày)<input id="sR" type="number" min="0" max="60" placeholder="Giữ nguyên"></label><label>Nhắc việc hàng ngày<select id="sY"><option value="">Giữ nguyên</option><option value="1">Chuyển sang nhắc hàng ngày</option></select></label><label>Tiến độ<select id="sC"><option value="">Giữ nguyên</option></select></label></div>
 <label>Kết quả thực hiện<textarea id="sK" maxlength="1000" placeholder="Giữ nguyên"></textarea></label><label>Ghi chú<textarea id="sG" maxlength="1000" placeholder="Giữ nguyên"></textarea></label>
 <p id="se" role="alert" class="cap"></p><div class="row"><button class="main" id="ss"></button><button type="button" id="sc">Đóng</button></div></form></dialog>
 <dialog id="bd" aria-labelledby="bt"><form id="bf"><h2 id="bt" style="margin-bottom:10px"></h2><p id="bh" class="demo"></p>
 <label><span id="bl"></span><textarea id="bulk" style="min-height:150px"></textarea></label>
 <div id="bo"><p class="demo"><b>Dùng cho những dòng để trống:</b></p><div class="two"><label>Phụ trách chung<select id="bL"></select></label><label>Thời hạn<input id="bD" type="date"></label><label>Chuyên đề<select id="bT"></select></label><label>Đơn vị nhận<input id="bU" maxlength="120"></label></div>
+<label class="ck"><input type="checkbox" id="bY"> Nhắc việc hàng ngày (cho những dòng không ghi thời hạn)</label>
 <label class="ck"><input type="checkbox" id="bN"> Tự thêm cán bộ chưa có trong danh sách</label></div>
 <div id="bp"></div><p id="be" role="alert" style="color:var(--late);font-weight:600"></p><div class="row"><button class="main" id="bs"></button><button type="button" id="bc">Đóng</button></div></form></dialog>
 <div id="msg" role="status" hidden><span></span><button hidden>Hoàn tác</button></div>
-<script type="module" src="app.js?v=2026-12-24.5"></script>
+<script type="module" src="app.js?v=2026-12-24.6"></script>
 </body></html>
